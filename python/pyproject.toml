@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tr-validators"
+version = "0.1.0"
+description = "TC Kimlik No, Vergi No (VKN), TR IBAN, plaka ve telefon doğrulama. Sıfır bağımlılık."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Dea Teknoloji"}]
+keywords = [
+    "tckn", "tc kimlik", "tc kimlik no dogrulama", "vkn", "vergi numarasi",
+    "iban", "turkey", "turkiye", "validation", "validator", "plaka",
+    "telefon", "e-fatura",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Turkish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/Alacaprophet/tr-validators"
+Issues = "https://github.com/Alacaprophet/tr-validators/issues"
+Changelog = "https://github.com/Alacaprophet/tr-validators/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "--doctest-modules"
+testpaths = ["tests", "src"]

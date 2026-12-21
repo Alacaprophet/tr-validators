@@ -1,0 +1,34 @@
+{
+  "name": "tr-validators",
+  "version": "0.1.0",
+  "description": "TC Kimlik No, Vergi No (VKN), TR IBAN, plaka ve telefon doğrulama. Sıfır bağımlılık.",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.mjs", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": [
+    "tckn", "tc-kimlik", "tc-kimlik-no", "vkn", "vergi-numarasi", "iban",
+    "turkey", "turkiye", "validation", "validator", "plaka", "telefon",
+    "e-fatura"
+  ],
+  "author": "Dea Teknoloji",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alacaprophet/tr-validators.git",
+    "directory": "js"
+  },
+  "bugs": "https://github.com/Alacaprophet/tr-validators/issues",
+  "homepage": "https://github.com/Alacaprophet/tr-validators#readme"
+}
