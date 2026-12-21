@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "TC Kimlik No, Vergi No (VKN), TR IBAN, plaka ve telefon doğrulama. Sıfır bağımlılık."
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{name = "Dea Teknoloji"}]
 keywords = [
     "tckn", "tc kimlik", "tc kimlik no dogrulama", "vkn", "vergi numarasi",
