@@ -117,7 +117,7 @@ olmadığını, kime ait olduğunu söylemez.
 - **IBAN:** `TR` + 24 rakam, rezerv hane `0`, ISO 13616 mod-97 kontrolü.
   Sadece TR IBAN'ları kabul edilir.
 - **Plaka:** İl kodu 01-81, harf/rakam kombinasyonu kurallara uygun mu
-  (1 harf + 4 rakam, 2 harf + 3-4 rakam, 3 harf + 2-3 rakam). Türkçe karakter,
+  (1 harf + 4-5 rakam, 2 harf + 3-4 rakam, 3 harf + 2-3 rakam). Türkçe karakter,
   Q, W, X kabul edilmez. Özel plakalar için `strict=False`.
 - **Telefon:** Mobil (5xx), sabit hat (2xx/3xx/4xx) ve 0800/0850 numaraları.
   Çıktı her zaman E.164 (`+90...`) biçiminde.
