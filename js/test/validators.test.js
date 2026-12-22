@@ -60,10 +60,10 @@ test('iban', () => {
 });
 
 test('plaka', () => {
-  for (const ok of ['34 A 1234', '06 AB 123', '06 AB 1234', '35 ABC 12', '34abc123', '81 ZZ 999']) {
+  for (const ok of ['34 A 1234', '34 A 12345', '06 AB 123', '06 AB 1234', '35 ABC 12', '34abc123', '81 ZZ 999']) {
     assert.ok(v.isValidPlate(ok), ok);
   }
-  for (const bad of ['00 A 1234', '82 A 1234', '34 A 123', '34 ABC 1234', '34 QW 123', '34 ABCD 12', '']) {
+  for (const bad of ['00 A 1234', '82 A 1234', '34 A 123', '34 ABC 1234', '34 A 123456', '34 AB 12345', '34 QW 123', '34 ABCD 12', '']) {
     assert.equal(v.isValidPlate(bad), false, bad);
   }
   assert.ok(v.isValidPlate('34 QW 123', { strict: false }));

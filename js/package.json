@@ -1,6 +1,6 @@
 {
   "name": "tr-validators",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "TC Kimlik No, Vergi No (VKN), TR IBAN, plaka ve telefon doğrulama. Sıfır bağımlılık.",
   "main": "index.js",
   "module": "index.mjs",

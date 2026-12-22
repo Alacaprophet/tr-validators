@@ -137,9 +137,9 @@ function ibanBankName(value) {
 
 // --- Plaka -----------------------------------------------------------------
 
-const PLATE_SHAPE = /^(\d{2})([A-Z]{1,3})(\d{2,4})$/;
+const PLATE_SHAPE = /^(\d{2})([A-Z]{1,3})(\d{2,5})$/;
 const PLATE_LETTERS = /^[ABCDEFGHIJKLMNOPRSTUVYZ]+$/;
-const DIGITS_FOR_LETTERS = { 1: [4], 2: [3, 4], 3: [2, 3] };
+const DIGITS_FOR_LETTERS = { 1: [4, 5], 2: [3, 4], 3: [2, 3] };
 
 function splitPlate(value) {
   if (typeof value !== 'string') return null;

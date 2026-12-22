@@ -3,6 +3,11 @@
 Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) ve
 [Semantic Versioning](https://semver.org/lang/tr/) kurallarına uyar.
 
+## [0.1.1] - 2026-12-22
+
+### Düzeltildi
+- Plaka: tek harfli plakalarda 5 rakam da geçerli (`34 A 12345`). Önceki sürüm bunları yanlışlıkla reddediyordu.
+
 ## [0.1.0] - 2026-12-20
 
 İlk sürüm.

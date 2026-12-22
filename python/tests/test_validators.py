@@ -121,7 +121,7 @@ def test_iban_bank():
 # --- Plaka ------------------------------------------------------------------
 
 @pytest.mark.parametrize("value", [
-    "34 A 1234", "06 AB 123", "06 AB 1234", "35 ABC 12", "35 ABC 123",
+    "34 A 1234", "34 A 12345", "06 AB 123", "06 AB 1234", "35 ABC 12", "35 ABC 123",
     "34abc123", "01-A-1234", "81 ZZ 999",
 ])
 def test_plate_valid(value):
@@ -133,6 +133,8 @@ def test_plate_valid(value):
     "82 A 1234",    # il kodu 82
     "34 A 123",     # tek harf + 3 rakam
     "34 ABC 1234",  # üç harf + 4 rakam
+    "34 A 123456",  # tek harf + 6 rakam
+    "34 AB 12345",  # iki harf + 5 rakam
     "34 QW 123",    # Q, W kullanılmıyor
     "34 ÇA 123",
     "34 ABCD 12",

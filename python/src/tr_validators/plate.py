@@ -4,7 +4,7 @@ Biçim: il kodu (01-81) + harf grubu + rakam grubu.
 
 Harf/rakam kombinasyonları (sivil plakalar):
 
-    1 harf  -> 4 rakam      34 A 1234
+    1 harf  -> 4-5 rakam    34 A 1234, 34 A 12345
     2 harf  -> 3-4 rakam    06 AB 123, 06 AB 1234
     3 harf  -> 2-3 rakam    35 ABC 12, 35 ABC 123
 
@@ -15,9 +15,9 @@ strict=False verirseniz sadece genel şekle bakılır.
 
 import re
 
-_SHAPE = re.compile(r"^(\d{2})([A-Z]{1,3})(\d{2,4})$")
+_SHAPE = re.compile(r"^(\d{2})([A-Z]{1,3})(\d{2,5})$")
 _ALLOWED_LETTERS = set("ABCDEFGHIJKLMNOPRSTUVYZ")
-_DIGITS_FOR_LETTERS = {1: (4,), 2: (3, 4), 3: (2, 3)}
+_DIGITS_FOR_LETTERS = {1: (4, 5), 2: (3, 4), 3: (2, 3)}
 
 
 def _split(value):

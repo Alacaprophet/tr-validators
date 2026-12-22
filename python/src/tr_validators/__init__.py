@@ -11,7 +11,7 @@ from .plate import format_plate, is_valid_plate
 from .tckn import generate_tckn, is_valid_tckn
 from .vkn import generate_vkn, is_valid_tax_id, is_valid_vkn
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "is_valid_tckn", "generate_tckn",
